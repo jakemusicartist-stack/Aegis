@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Squircle-bounded dark glass container with 1.5dp specular highlight rim -->
+    <path
+        android:fillColor="#14FFFFFF"
+        android:strokeColor="#4DFFFFFF"
+        android:strokeWidth="1.5"
+        android:pathData="M54,26 C72,26 82,26 82,54 C82,82 72,82 54,82 C36,82 26,82 26,54 C26,26 36,26 54,26 Z" />
+
+    <!-- Back overlapping emerald accent shield layer (25% opacity) -->
+    <path
+        android:fillColor="#4030D158"
+        android:pathData="M58,36.5 L72,42.5 L72,53.5 C72,63.2 65.8,70.2 58,73.5 C50.2,70.2 44,63.2 44,53.5 L44,42.5 Z" />
+
+    <!-- Front frosted glass geometric shield layer (90% opacity) -->
+    <path
+        android:fillColor="#E6FFFFFF"
+        android:strokeColor="#4DFFFFFF"
+        android:strokeWidth="1.0"
+        android:pathData="M51,34.5 L66,40.5 L66,52.5 C66,62.8 59.5,70.5 51,74 C42.5,70.5 36,62.8 36,52.5 L36,40.5 Z" />
+
+    <!-- Crisp inner geometric notch / core mark -->
+    <path
+        android:fillColor="#30D158"
+        android:pathData="M51,45.5 L57,48.2 L57,53.2 C57,57.8 54.4,61.1 51,62.8 C47.6,61.1 45,57.8 45,53.2 L45,48.2 Z" />
+</vector>

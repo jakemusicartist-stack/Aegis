@@ -1,0 +1,29 @@
+# Gradle & Android Studio
+.gradle/
+.kotlin/
+build/
+app/build/
+local.properties
+.idea/
+*.iml
+captures/
+.cxx/
+.externalNativeBuild/
+
+# Keystores & APKs (upload APKs via GitHub Releases, not git history)
+*.jks
+*.keystore
+*.apk
+*.ap_
+*.aab
+*.idsig
+releases/
+
+# Local push helper
+push_to_github.bat
+
+# OS & Temp
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak

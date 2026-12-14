@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 108 108">
+  <defs>
+    <radialGradient id="bgGlow" cx="50%" cy="20%" r="72%">
+      <stop offset="0%" stop-color="#1E1E22" />
+      <stop offset="100%" stop-color="#000000" />
+    </radialGradient>
+  </defs>
+  <rect width="108" height="108" rx="26" fill="url(#bgGlow)" />
+  <path d="M54,22 C74,22 86,22 86,54 C86,86 74,86 54,86 C34,86 22,86 22,54 C22,22 34,22 54,22 Z"
+        fill="rgba(255,255,255,0.08)" stroke="rgba(255,255,255,0.30)" stroke-width="1.5" />
+  <path d="M58,34.5 L74,41 L74,53.5 C74,64.2 67,72 58,75.5 C49,72 42,64.2 42,53.5 L42,41 Z"
+        fill="rgba(48,209,88,0.25)" />
+  <path d="M51,32.5 L68,39.5 L68,52.5 C68,64 60.5,72.5 51,76.5 C41.5,72.5 34,64 34,52.5 L34,39.5 Z"
+        fill="rgba(255,255,255,0.90)" stroke="rgba(255,255,255,0.30)" stroke-width="1.0" />
+  <path d="M51,44.5 L58,47.5 L58,53 C58,58.2 55,62 51,64 C47,62 44,58.2 44,53 L44,47.5 Z"
+        fill="#30D158" />
+</svg>
